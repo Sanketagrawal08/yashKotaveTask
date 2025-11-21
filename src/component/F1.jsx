@@ -9,6 +9,7 @@ import {
   Share,
 } from "lucide-react";
 import Navbar from "./Navbar";
+import F2 from "./F2";
 
 const F1 = () => {
   return (
@@ -23,7 +24,7 @@ const F1 = () => {
 
       <div className="flex w-full h-[80vh]">
         {/* === LEFT TEXT SECTION === */}
-        <div className="w-1/2 text-white justify-center p-4 flex flex-col">
+        <div className="w-1/2 text-white justify-center p-4 flex flex-col pt-24">
           <h1 className="text-8xl font-bold">Earth's Exhale</h1>
           <p className="text-1xl">
             "Lorem ipsum" dolor sit amet consectetur adipisicing elit.
@@ -91,7 +92,7 @@ const F1 = () => {
         </div>
 
         {/* === RIGHT IMAGE + TEXT CARD === */}
-        <div className="w-1/2 flex items-center justify-end mr-8">
+        <div className="w-1/2 flex items-center justify-end mr-8 mt-16">
           <div
             className="relative bg-no-repeat bg-center bg-cover rounded-xl p-6 flex flex-col items-start justify-start text-left"
             style={{
@@ -128,6 +129,9 @@ const F1 = () => {
         </div>
 
       </div>
+
+
+     <F2 />
     </div>
   );
 };
